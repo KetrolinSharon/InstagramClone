@@ -1,0 +1,118 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "KL_Rahul",
+        "profile_pic": "/assets/rahul.webp"
+      },
+      "image": "/assets/post1.jpg",
+      "caption": "Introducing Myself as CAPTAIN",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot 😍"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Rohith45_Sharma",
+        "profile_pic": "/assets/rohit.webp"
+      },
+      "image": "/assets/post2.jpg",
+      "caption": "Retained Champions MUMBAI INDIANS",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Looks cozy ☕"
+        }
+      ],
+      "timestamp": "2025-02-12T09:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Virat18_Kohli",
+        "profile_pic": "/assets/virat.webp"
+      },
+      "image": "/assets/post3.jpg",
+      "caption": "Lost in the Century",
+      "likes": 240,
+      "comments": [],
+      "timestamp": "2025-02-13T18:45:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "ketro_sharon",
+    "profile_pic": "/assets/rose.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "KL_Rahul",
+      "profile_pic": "/assets/rahul.webp"
+    },
+    {
+      "id": "102",
+      "username": "Rohith45_Sharma",
+      "profile_pic": "/assets/rohit.webp"
+    },
+    {
+      "id": "103",
+      "username": "Virat18_Kohli",
+      "profile_pic": "/assets/virat.webp"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "KL_Rahul",
+        "profile_pic": "/assets/rahul.webp"
+      },
+      "image": "/assets/rahulvertical.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Rohith45_Sharma",
+        "profile_pic": "/assets/rohit.webp"
+      },
+      "image": "/assets/rohitvertical.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Virat18_Kohli",
+        "profile_pic": "/assets/virat.webp"
+      },
+      "image": "/assets/viratvertical.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "102",
+      "username": "Rohith45_Sharma"
+    },
+    {
+      "id": "103",
+      "username": "Virat18_Kohli"
+    }
+  ]
+}
